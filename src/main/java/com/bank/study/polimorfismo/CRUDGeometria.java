@@ -18,9 +18,6 @@ public class CRUDGeometria {
                 System.out.println("O programa está sendo encerrado");
                 break;
             }
-            else if{
-
-            }
             Forma quadrado = new Quadrado(4); // Forma tem um conbtrato com a classe quadrado, usa esse contrato pra calcauylar a area do quadrado
             System.out.println("A área do quadrado é igual a " + quadrado.calcularArea() + " m²");
             Forma[] formas = new Forma[3];
