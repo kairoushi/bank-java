@@ -4,6 +4,13 @@ import java.util.Scanner;
 
 public class CRUDCidade {
     public static void main(String[] args) {
+
+        CirculoHeranca circulo = new CirculoHeranca();
+        circulo.setRaio(4);
+        circulo.calcularAreaHeranca(circulo.getRaio());
+
+
+
         String[] cidades = new String[20];
         Scanner scan = new Scanner(System.in);
         int contador = 0;
@@ -75,3 +82,16 @@ public class CRUDCidade {
          }
     }
 }
+
+/*
+PessoaEncapsulamentoTeste pssoa = new PessoaEncapsulamentoTeste();
+Scanner scan = new Scanner(System.in);
+String nome = scan.nextLine();
+        if (nome != null){
+        pssoa.setNome(nome);
+            System.out.println(pssoa.getNome());
+        }
+        if(pssoa.getNome().equals("Rodrigo")){
+        System.out.println(pssoa.getNome());
+        }
+*/
