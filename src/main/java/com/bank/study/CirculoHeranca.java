@@ -1,6 +1,6 @@
 package com.bank.study;
 
-public class CírculoHeranca extends FormaHeranca {
+public class CirculoHeranca extends FormaHeranca {
     public int getRaio() {
         return raio;
     }
@@ -12,7 +12,8 @@ public class CírculoHeranca extends FormaHeranca {
     private int raio;
 
     @Override
-    public double calcularAreaHeranca() {
+    public double calcularAreaHeranca(int banana) {
         return ((getRaio()*getRaio())*pi);
     }
 }
+

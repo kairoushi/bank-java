@@ -1,4 +1,11 @@
 package bank.repository;
 
-public interface ContaDAO {
+
+import bank.model.Conta;
+
+import java.util.Set;
+
+public interface ContaDAO extends GenericsInterface <Conta, String> {
+
+    public Set<Conta> getListAll();
 }
